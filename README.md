@@ -7,8 +7,8 @@ This is a simple script that converts markdown to Telegram MarkdownV2 style and 
 ## Usage
 Setup environment:
 ```bash
-virtualenv venv
-source venv/bin/activate
+virtualenv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
