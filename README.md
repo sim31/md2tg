@@ -1,4 +1,4 @@
-# Markdown to Telegram converter bot
+# Markdown to Telegram converter
 
 Copy pasting markdown into telegram chats do not work (it is not rendered correctly), even if using their own [Telegram V2 format](https://core.telegram.org/bots/api#markdownv2-style).
 
